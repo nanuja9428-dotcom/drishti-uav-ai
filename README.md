@@ -58,3 +58,22 @@ During disasters and emergency situations, locating survivors is difficult due t
 - AI Mission Planning
 - Medical Supply Delivery
 - Cloud Dashboard
+# 📽️ Project Resources
+
+## 📄 Project Presentation
+
+👉 **View Presentation:**  
+https://docs.google.com/presentation/d/1023DJkTv839YJIvTXGot83t_sBlUy0nE/edit?usp=drive_link&ouid=106150584076852093402&rtpof=true&sd=true
+
+---
+
+## 🎥 Demo Video
+
+👉 **Watch Demo:**  
+https://youtu.be/nY7reTew1go
+
+---
+
+## 💻 GitHub Repository
+
+👉 https://github.com/YOUR_GITHUB_USERNAME/drishti-uav-ai
